@@ -1,0 +1,6 @@
+pandas
+faker
+duckdb
+temporalio
+pymongo
+python-dotenv
